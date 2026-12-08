@@ -1,0 +1,17 @@
+{
+  "name": "ピタドリ｜ニガテにピタッと合う数学ドリル",
+  "short_name": "ピタドリ",
+  "description": "まちがえ方からつまずきを見つけて、一人ひとりの苦手に合わせた数学の練習問題を出すアプリ。先生は苦手マップと個別プリントを作れます。",
+  "id": "/pita-dori/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f5f3ff",
+  "theme_color": "#6a4fe0",
+  "lang": "ja",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"}
+  ]
+}
